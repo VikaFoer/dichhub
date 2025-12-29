@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дічь Хаб - Генератор картинок</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="logo-text">Дічь</span>
+                <span class="logo-box">Хаб</span>
+            </div>
+            <div class="helper-dog" id="helperDog">
+                <div class="dog-avatar">🐕</div>
+                <div class="dog-name">Майор Алєг Бакінскій</div>
+            </div>
+        </header>
+
+        <div class="greeting-modal" id="greetingModal">
+            <div class="greeting-content">
+                <div class="greeting-icon">🎉</div>
+                <h2>Привіт, Рома!</h2>
+                <p id="greetingText"></p>
+                <button class="close-btn" onclick="closeGreeting()">Продовжити</button>
+            </div>
+        </div>
+
+        <main>
+            <div class="generator-section">
+                <h1>Генератор картинок</h1>
+                <p class="subtitle">Опиши що хочеш побачити, і ми це створимо!</p>
+                
+                <div class="input-section">
+                    <textarea 
+                        id="promptInput" 
+                        placeholder="Наприклад: красивий закат над морем, фантастичний дракон, космічний корабель..."
+                        rows="4"
+                    ></textarea>
+                    <button class="generate-btn" onclick="generateImage()">
+                        <span>🎨</span>
+                        <span>Згенерувати</span>
+                    </button>
+                </div>
+
+                <div class="result-section" id="resultSection" style="display: none;">
+                    <div class="image-container">
+                        <img id="generatedImage" src="" alt="Згенерована картинка">
+                        <div class="image-actions">
+                            <button class="action-btn" onclick="downloadImage()">💾 Завантажити</button>
+                            <button class="action-btn" onclick="generateAgain()">🔄 Згенерувати ще</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="loading" id="loading" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Майор Алєг Бакінскій працює над твоєю картинкою...</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>З любов'ю від Майора Алєга Бакінського 🐕</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
